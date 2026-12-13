@@ -2,7 +2,7 @@
 
 Desenvolvedor full stack em Curitiba. No dia a dia trabalho com Java e Spring Boot no backend e Flutter no web e no mobile. Na empresa também atuo em projetos internos com React, Node.js e JavaScript.
 
-Para aprofundar o front-end, estou estudando Angular.
+Para aprofundar o front-end, gosto de trabalhar com Angular.
 
 Gosto de projetos que resolvem um problema concreto, de preferência com uma parte que roda sozinha: coleta agendada, alerta, bot, integração.
 
